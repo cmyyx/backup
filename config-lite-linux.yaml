@@ -10,7 +10,7 @@ authentication:
 bind-address: "*" # 绑定地址，* 表示所有地址
 mode: rule # 代理模式，rule表示规则模式
 log-level: info # 日志级别
-ipv6: false
+ipv6: true
 #  控制面板
 external-controller: 0.0.0.0:9090 # RESTful API 监听地址
 # external-controller-tls: 0.0.0.0:9443 # RESTful API HTTPS 监听地址，需要配置 tls 部分配置文件
