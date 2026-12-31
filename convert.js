@@ -224,7 +224,8 @@ const dnsConfig = {
     //"use-system-hosts": true,
     "enhanced-mode": "fake-ip",
     "fake-ip-filter-mode": "blacklist",
-    "fake-ip-range": "28.0.0.1/8",
+    "fake-ip-range": "198.18.0.1/16",
+    "fake-ip-range6": "fc00::/18",
     "fake-ip-filter": [
         "localhost",
         "GEOSITE:CN,PRIVATE",
